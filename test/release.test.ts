@@ -127,7 +127,8 @@ test("CHANGELOG has a section for VERSION, and tools/notes.sh prints it alone", 
   const r = run(join(ROOT, "tools", "notes.sh"), [VERSION]);
   assert.equal(r.code, 0, r.stderr);
   assert.equal(r.stderr, "");
-  assert.match(r.stdout, /^### Added\n/m);
+  // The notes are a release's change groups, whichever Keep a Changelog groups it has (0.1.1 has only Changed).
+  assert.match(r.stdout, /^### (Added|Changed|Deprecated|Removed|Fixed|Security)\n/m, "a Keep a Changelog group");
   assert.doesNotMatch(r.stdout, /^## /m, "up to the next version's heading");
   const start = CHANGELOG.indexOf(`## [${VERSION}]`);
   const body = CHANGELOG.slice(CHANGELOG.indexOf("\n", start) + 1, (CHANGELOG.indexOf("\n## ", start + 1) + 1 || CHANGELOG.length + 1) - 1);

@@ -41,7 +41,7 @@ test("integration --json: its schema, the version, the jhon it needs, the plugin
   assert.deepEqual(JSON.parse(r.stdout), {
     schema: "jhon-studio.integration/v1",
     version: cli(["--version"]).stdout.trim(),
-    requires_jhon: ">=0.5.0-rc.1",
+    requires_jhon: ">=0.5.0-rc.2",
     contract: "jhon.integration/v1",
     plugin_dir: join(root, "plugin", "claude-code"),
     skill: join(root, "plugin", "claude-code", "skills", "video", "SKILL.md"),
@@ -52,7 +52,7 @@ test("integration --json: its schema, the version, the jhon it needs, the plugin
 test("the jhon it needs: SCHEMA, CONTRACT and REQUIRES_JHON are the values integration --json gives (one source)", () => {
   assert.equal(SCHEMA, "jhon-studio.integration/v1");
   assert.equal(CONTRACT, "jhon.integration/v1");
-  assert.equal(REQUIRES_JHON, ">=0.5.0-rc.1");
+  assert.equal(REQUIRES_JHON, ">=0.5.0-rc.2");
   const j = JSON.parse(cli(["integration", "--json"]).stdout);
   assert.deepEqual([j.schema, j.requires_jhon, j.contract], [SCHEMA, REQUIRES_JHON, CONTRACT]);
 });
