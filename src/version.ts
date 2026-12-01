@@ -9,7 +9,7 @@
  */
 
 /** The version: SemVer, X.Y.Z or X.Y.Z-rc.N (the release tag is v<VERSION>). */
-export const VERSION = "0.1.0";
+export const VERSION = "0.1.1";
 
 /** The schema of `jhon-studio integration --json`'s own JSON. */
 export const SCHEMA = "jhon-studio.integration/v1";
@@ -21,7 +21,7 @@ export const CONTRACT = "jhon.integration/v1";
  * The jhon versions this release runs with: a SemVer range in the syntax jhon reads (>=, >, <=,
  * <, = on full x.y.z versions; spaces AND, `||` OR; no ^, ~ or x).
  */
-export const REQUIRES_JHON = ">=0.5.0-rc.1";
+export const REQUIRES_JHON = ">=0.5.0-rc.2";
 
 /** The GitHub repository the releases come from. */
 export const REPOSITORY = "jachavarro2004/jhon-studio";

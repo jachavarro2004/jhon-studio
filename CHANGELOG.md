@@ -7,6 +7,11 @@ notes are its section here.
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-11-30
+
+It runs with jhon `>=0.5.0-rc.2` (`requires_jhon`): jhon 0.5.0-rc.1 is withdrawn for security
+fixes that 0.5.0-rc.2 carries, so the minimum moves.
+
 ### Changed
 
 - The README follows the skeleton every Jhon repository shares: banner, its own line, badges,
@@ -14,6 +19,10 @@ notes are its section here.
   shows the sample film made by jhon-studio (an inline preview, docs/assets/sample-preview.webp,
   linking to the film on GitHub, and the film with Spanish subtitles) and the sample's review
   contact sheet (docs/assets/sample-review.png).
+- The jhon it runs with: `requires_jhon` is `>=0.5.0-rc.2` (it was `>=0.5.0-rc.1`). jhon
+  0.5.0-rc.1 is withdrawn for security fixes that 0.5.0-rc.2 carries; a jhon outside the range
+  keeps the studio off with its one note. CI's minimum jhon (`.github/workflows/jhon.yml`, read
+  from `src/version.ts`) is now 0.5.0-rc.2.
 
 ## [0.1.0]
 
